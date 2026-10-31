@@ -1,0 +1,66 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "NSRemovableVolumesUsageDescription": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SD 카드의 사진과 동영상을 읽어 업로드합니다."
+          }
+        }
+      }
+    },
+    "NSNetworkVolumesUsageDescription": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "사진을 NAS에 복사합니다."
+          }
+        }
+      }
+    },
+    "CFBundleDisplayName": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Docking"
+          }
+        }
+      }
+    },
+    "CFBundleName": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Docking"
+          }
+        }
+      }
+    },
+    "NSLocationUsageDescription": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "근처 Wi-Fi 이름으로 집에 있는지 확인합니다."
+          }
+        }
+      }
+    },
+    "NSLocationWhenInUseUsageDescription": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "근처 Wi-Fi 이름으로 집에 있는지 확인합니다."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

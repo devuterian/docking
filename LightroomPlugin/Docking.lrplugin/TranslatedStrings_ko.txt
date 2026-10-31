@@ -1,0 +1,1 @@
+"$$$/Docking/Menu/ImportWaiting=대기 중인 Docking 폴더 가져오기"

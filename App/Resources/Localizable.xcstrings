@@ -1,0 +1,3056 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "%@ doesn’t have enough space. %@ is needed, but only %@ is free.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@의 공간이 부족합니다. %2$@가 필요하지만 %3$@만 남아 있습니다."
+          }
+        }
+      }
+    },
+    "%@ free": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 남음"
+          }
+        }
+      }
+    },
+    "%@ is behind the same router as this Mac": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이 Mac과 같은 공유기에서 %@에 연결됨"
+          }
+        }
+      }
+    },
+    "%@ is reached over the internet": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@에 인터넷을 통해 연결됨"
+          }
+        }
+      }
+    },
+    "%@ is using the card, so it couldn’t be formatted. Quit %@, then try again.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@에서 카드를 사용 중이라 포맷하지 못했습니다. %2$@을(를) 종료한 다음 다시 시도하십시오."
+          }
+        }
+      }
+    },
+    "%@/s": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@/s"
+          }
+        }
+      }
+    },
+    "%@: %@": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@: %2$@"
+          }
+        }
+      }
+    },
+    "%@: %lld of %lld copied": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@: %2$lld/%3$lld개 복사됨"
+          }
+        }
+      }
+    },
+    "%lld RAW": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RAW %lld장"
+          }
+        }
+      }
+    },
+    "%lld failed": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld개 실패"
+          }
+        }
+      }
+    },
+    "%lld files": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld개"
+          }
+        }
+      }
+    },
+    "%lld files couldn’t be deleted": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "삭제하지 못한 파일 %lld개"
+          }
+        }
+      }
+    },
+    "%lld files need attention": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld개 확인 필요"
+          }
+        }
+      }
+    },
+    "%lld of %lld · %@ of %@": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld/%2$lld개 · %3$@/%4$@"
+          }
+        }
+      }
+    },
+    "A different file with the same name is already there.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "같은 이름의 다른 파일이 이미 있음"
+          }
+        }
+      }
+    },
+    "About %@ left": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 남음"
+          }
+        }
+      }
+    },
+    "About Docking": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Docking 정보"
+          }
+        }
+      }
+    },
+    "Account": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "계정"
+          }
+        }
+      }
+    },
+    "Add copied photos to Lightroom Classic": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "복사한 사진을 Lightroom Classic에 추가"
+          }
+        }
+      }
+    },
+    "Add to Lightroom Classic": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lightroom Classic에 추가"
+          }
+        }
+      }
+    },
+    "Add videos to photos already uploaded": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "업로드한 사진에 동영상 추가"
+          }
+        }
+      }
+    },
+    "Adding to Lightroom…": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lightroom에 추가 중…"
+          }
+        }
+      }
+    },
+    "Adding to Lightroom… (%lld of %lld folders)": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lightroom에 추가 중…(폴더 %1$lld/%2$lld)"
+          }
+        }
+      }
+    },
+    "Advanced": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "고급"
+          }
+        }
+      }
+    },
+    "After installing, restart Lightroom Classic once so it loads the plug-in.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "설치한 후 Lightroom Classic을 한 번 재시작해야 플러그인이 적용됩니다."
+          }
+        }
+      }
+    },
+    "Album": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "앨범"
+          }
+        }
+      }
+    },
+    "Album name": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "앨범 이름"
+          }
+        }
+      }
+    },
+    "All done": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "모두 완료"
+          }
+        }
+      }
+    },
+    "All now": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "모두 지금"
+          }
+        }
+      }
+    },
+    "Allowed": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "허용됨"
+          }
+        }
+      }
+    },
+    "Allow…": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "허용…"
+          }
+        }
+      }
+    },
+    "Already on the NAS, so there’s nothing to copy here.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "NAS에 이미 있어서 여기에 복사할 파일이 없습니다."
+          }
+        }
+      }
+    },
+    "Ask before uploading": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "업로드 전에 확인"
+          }
+        }
+      }
+    },
+    "At home": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "집에서"
+          }
+        }
+      }
+    },
+    "Away from home": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "외부"
+          }
+        }
+      }
+    },
+    "Away from home · %@": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "외부 네트워크 · %@"
+          }
+        }
+      }
+    },
+    "Away from home, cards are copied to a local drive. When you’re back, the photos are uploaded and the folders are moved to the NAS, and Lightroom is updated to the new location.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "외부에서는 카드를 로컬 드라이브에 복사합니다. 집에 돌아오면 사진을 업로드하고 폴더를 NAS로 이동한 후 Lightroom의 위치도 함께 변경합니다."
+          }
+        }
+      }
+    },
+    "Away from home, so copying to %@ instead of the NAS. It’s moved to the NAS when you’re back.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "외부 네트워크라 NAS 대신 %@에 복사합니다. 집에 오면 NAS로 옮깁니다."
+          }
+        }
+      }
+    },
+    "Away · %@": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "외부 · %@"
+          }
+        }
+      }
+    },
+    "Camera files deleted": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "카메라 파일 삭제 완료"
+          }
+        }
+      }
+    },
+    "Camera files were deleted, but the card couldn’t be renamed to %@.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "카메라 파일은 삭제했지만 카드 이름을 %@로 바꾸지 못했습니다. Finder에서 직접 바꾸면 됩니다."
+          }
+        }
+      }
+    },
+    "Cancel": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "취소"
+          }
+        }
+      }
+    },
+    "Can’t Format Card": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "포맷할 수 없음"
+          }
+        }
+      }
+    },
+    "Can’t check ^[%lld file](inflect: true) because the copy location isn’t connected": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "복사한 곳이 연결되지 않아 확인할 수 없는 파일 %lld개"
+          }
+        }
+      }
+    },
+    "Can’t format yet: %@": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "아직 포맷할 수 없음 · %@"
+          }
+        }
+      }
+    },
+    "Card": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "카드"
+          }
+        }
+      }
+    },
+    "Card name: %@": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "카드 이름: %@"
+          }
+        }
+      }
+    },
+    "Change…": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "변경…"
+          }
+        }
+      }
+    },
+    "Check Again": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "다시 확인"
+          }
+        }
+      }
+    },
+    "Check Lightroom": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lightroom 확인 필요"
+          }
+        }
+      }
+    },
+    "Checking copies…": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "복사본 확인 중…"
+          }
+        }
+      }
+    },
+    "Checking folders…": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "폴더 확인 중…"
+          }
+        }
+      }
+    },
+    "Checking…": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "확인 중…"
+          }
+        }
+      }
+    },
+    "Choose": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "선택"
+          }
+        }
+      }
+    },
+    "Choose a copy location to add photos to Lightroom.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lightroom에 추가하려면 복사 위치를 선택하십시오."
+          }
+        }
+      }
+    },
+    "Choose an account": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "계정 선택 필요"
+          }
+        }
+      }
+    },
+    "Choosing files": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "파일 선택"
+          }
+        }
+      }
+    },
+    "Chosen in Docking": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Docking에서 선택한 계정"
+          }
+        }
+      }
+    },
+    "Close": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "닫기"
+          }
+        }
+      }
+    },
+    "Connected": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "연결됨"
+          }
+        }
+      }
+    },
+    "Connected directly to %@ on the local network": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "로컬 네트워크에서 %@에 직접 연결됨"
+          }
+        }
+      }
+    },
+    "Connecting to %@…": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@에 연결 중…"
+          }
+        }
+      }
+    },
+    "Connection and logs": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "연결 및 로그"
+          }
+        }
+      }
+    },
+    "Copied": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "복사됨"
+          }
+        }
+      }
+    },
+    "Copied photos are added in place. RAW+JPEG pairs stay together.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "복사한 위치 그대로 추가됩니다. RAW+JPEG는 한 장으로 묶입니다."
+          }
+        }
+      }
+    },
+    "Copies aren’t checked. This is faster, but damaged copies won’t be caught.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "복사본을 검증하지 않습니다. 더 빠르지만 손상된 파일을 찾을 수 없습니다."
+          }
+        }
+      }
+    },
+    "Copy": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "복사"
+          }
+        }
+      }
+    },
+    "Copy Last Log": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "마지막 로그 복사"
+          }
+        }
+      }
+    },
+    "Copy Log": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "로그 복사"
+          }
+        }
+      }
+    },
+    "Copy failed": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "복사 실패"
+          }
+        }
+      }
+    },
+    "Copy locations": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "복사 위치"
+          }
+        }
+      }
+    },
+    "Copy to": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "복사 위치"
+          }
+        }
+      }
+    },
+    "Copying %lld of %lld": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "복사 중(%1$lld/%2$lld)"
+          }
+        }
+      }
+    },
+    "Copying to %@…": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@에 복사 중…"
+          }
+        }
+      }
+    },
+    "Couldn’t connect to %@. Check that it’s turned on and connected, then try again.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@에 연결할 수 없습니다. 전원과 연결 상태를 확인한 후 다시 시도하십시오."
+          }
+        }
+      }
+    },
+    "Couldn’t create the file. Check that the location is writable.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "파일을 만들 수 없습니다. 복사 위치에 쓸 수 있는지 확인하십시오."
+          }
+        }
+      }
+    },
+    "Couldn’t find the Lightroom catalog. Move it in Lightroom instead.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lightroom 카탈로그를 찾을 수 없음. Lightroom에서 직접 이동하십시오."
+          }
+        }
+      }
+    },
+    "Couldn’t finish": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "작업 실패"
+          }
+        }
+      }
+    },
+    "Couldn’t format the card. Quit any apps using the card, then try again.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "카드를 포맷하지 못했습니다. 카드를 사용 중인 앱을 종료한 다음 다시 시도하십시오."
+          }
+        }
+      }
+    },
+    "Couldn’t read the Lightroom catalog.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lightroom 카탈로그를 읽을 수 없음"
+          }
+        }
+      }
+    },
+    "Couldn’t read the card. Eject it, insert it again, then try again.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "카드 정보를 읽지 못했습니다. 카드를 꺼냈다가 다시 넣은 다음 다시 시도하십시오."
+          }
+        }
+      }
+    },
+    "Couldn’t tell where this Mac is": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "현재 위치를 확인할 수 없음"
+          }
+        }
+      }
+    },
+    "Couldn’t update the catalog.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "카탈로그를 변경할 수 없음"
+          }
+        }
+      }
+    },
+    "Couldn’t update the catalog: %@": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "카탈로그를 변경할 수 없음: %@"
+          }
+        }
+      }
+    },
+    "Delete": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "삭제"
+          }
+        }
+      }
+    },
+    "Delete After Uploading": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "업로드 후 삭제"
+          }
+        }
+      }
+    },
+    "Delete ^[%lld camera file](inflect: true)?": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "카메라 파일 %lld개를 삭제하시겠습니까?"
+          }
+        }
+      }
+    },
+    "Delete camera files only": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "카메라 파일만 삭제"
+          }
+        }
+      }
+    },
+    "Delete files from the card after uploading?": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "업로드한 파일을 카드에서 삭제하시겠습니까?"
+          }
+        }
+      }
+    },
+    "Delete from the card after uploading": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "업로드 후 카드에서 삭제"
+          }
+        }
+      }
+    },
+    "Delete…": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "삭제…"
+          }
+        }
+      }
+    },
+    "Deleting camera files…": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "카메라 파일 삭제 중…"
+          }
+        }
+      }
+    },
+    "Docking only reacts to cards in the Mac’s built-in SD card slot.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mac 본체의 SD 카드 슬롯에 넣은 카드만 인식합니다."
+          }
+        }
+      }
+    },
+    "Docking plug-in": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Docking 플러그인"
+          }
+        }
+      }
+    },
+    "Don’t add to an album": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "추가 안 함"
+          }
+        }
+      }
+    },
+    "Don’t copy": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "복사 안 함"
+          }
+        }
+      }
+    },
+    "Each copy is read back and compared with the original using xxHash.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "복사한 파일을 다시 읽어 xxHash로 원본과 비교합니다."
+          }
+        }
+      }
+    },
+    "Each file is removed from the SD card as soon as it’s in Google Photos. You won’t be able to import it into Lightroom from the card.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Google 포토에 업로드된 파일은 즉시 SD 카드에서 삭제됩니다. 삭제된 파일은 카드에서 Lightroom으로 가져올 수 없습니다."
+          }
+        }
+      }
+    },
+    "Eject Card": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "카드 추출"
+          }
+        }
+      }
+    },
+    "Erase": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "지우기"
+          }
+        }
+      }
+    },
+    "Erase the card after checking every copy": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "모든 복사본을 확인한 다음 카드를 지웁니다"
+          }
+        }
+      }
+    },
+    "Errors only": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "오류만"
+          }
+        }
+      }
+    },
+    "Every card gets its own log, even when nothing fails. When the limit is reached, the oldest logs are deleted.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "카드마다 성공 여부와 관계없이 로그를 남깁니다. 보관 용량을 넘으면 오래된 로그부터 삭제됩니다."
+          }
+        }
+      }
+    },
+    "Every file has a copy and is in Google Photos.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "모든 파일의 복사본과 Google 포토 업로드를 확인했습니다."
+          }
+        }
+      }
+    },
+    "Every file on the card is erased. This can’t be undone.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "카드의 모든 파일이 지워집니다. 되돌릴 수 없습니다."
+          }
+        }
+      }
+    },
+    "Everything": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "전체"
+          }
+        }
+      }
+    },
+    "Everything is already copied here.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "모든 파일이 이미 복사되어 있습니다."
+          }
+        }
+      }
+    },
+    "Everything on this card is already uploaded.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "모든 파일이 이미 업로드되어 있습니다."
+          }
+        }
+      }
+    },
+    "Everything was copied here on %@.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@에 모두 복사했습니다."
+          }
+        }
+      }
+    },
+    "Files at a time": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "동시 업로드 수"
+          }
+        }
+      }
+    },
+    "Files go into year and date folders by capture date, like 2026/2026-10-14. With a NAS address, the NAS connects automatically.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "촬영 날짜에 따라 2026/2026-10-14처럼 연도와 날짜 폴더에 저장됩니다. NAS 주소를 넣으면 NAS를 자동으로 연결합니다."
+          }
+        }
+      }
+    },
+    "Files other than camera files are erased too. This can’t be undone.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "카메라 파일이 아닌 파일도 함께 지워집니다. 되돌릴 수 없습니다."
+          }
+        }
+      }
+    },
+    "Finish uploading and copying, then try again.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "업로드와 복사를 마친 다음 다시 시도하십시오."
+          }
+        }
+      }
+    },
+    "Format": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "포맷"
+          }
+        }
+      }
+    },
+    "Format Card": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "카드 포맷"
+          }
+        }
+      }
+    },
+    "Format complete": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "포맷 완료"
+          }
+        }
+      }
+    },
+    "Format entire card": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "카드 전체 포맷"
+          }
+        }
+      }
+    },
+    "Format failed": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "포맷 실패"
+          }
+        }
+      }
+    },
+    "Format the card?": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "카드를 포맷하시겠습니까?"
+          }
+        }
+      }
+    },
+    "Formatting the card…": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "카드 포맷 중…"
+          }
+        }
+      }
+    },
+    "Format…": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "포맷…"
+          }
+        }
+      }
+    },
+    "General": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "일반"
+          }
+        }
+      }
+    },
+    "Getting ready…": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "준비 중…"
+          }
+        }
+      }
+    },
+    "Google Photos": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Google 포토"
+          }
+        }
+      }
+    },
+    "Google Photos already has ^[%lld file](inflect: true) from this card.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이 카드의 파일 %lld개가 이미 Google 포토에 있습니다."
+          }
+        }
+      }
+    },
+    "Google Photos: %lld of %lld uploaded": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Google 포토: %1$lld/%2$lld개 업로드됨"
+          }
+        }
+      }
+    },
+    "Google Photos: ^[%lld file](inflect: true) will upload when you’re home": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Google 포토: 집에서 %lld개 업로드 예정"
+          }
+        }
+      }
+    },
+    "Hide": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "숨기기"
+          }
+        }
+      }
+    },
+    "Hide (upload keeps going)": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "숨기기(업로드는 계속됨)"
+          }
+        }
+      }
+    },
+    "Home": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "집"
+          }
+        }
+      }
+    },
+    "Home Wi-Fi": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "집 Wi-Fi"
+          }
+        }
+      }
+    },
+    "Home Wi-Fi isn’t nearby": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "집 Wi-Fi가 근처에 없음"
+          }
+        }
+      }
+    },
+    "Home · %@": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "집 · %@"
+          }
+        }
+      }
+    },
+    "If any of these Wi-Fi networks is nearby, Docking treats this Mac as home. macOS only shows Wi-Fi names to apps with location access.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이 Wi-Fi 중 하나라도 근처에 있으면 집으로 인식합니다. macOS는 위치 접근 권한이 있는 앱에만 Wi-Fi 이름을 알려 줍니다."
+          }
+        }
+      }
+    },
+    "In Lightroom Classic, open Settings > General and turn off “Show import dialog when a memory card is detected”.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lightroom Classic의 설정 > 일반에서 ‘메모리 카드가 감지되면 가져오기 대화 상자 표시’를 끄십시오."
+          }
+        }
+      }
+    },
+    "Include files that aren’t photos or videos": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "사진·동영상 외 파일 포함"
+          }
+        }
+      }
+    },
+    "Insert an SD card to get started.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SD 카드를 넣으면 시작합니다."
+          }
+        }
+      }
+    },
+    "Install": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "설치"
+          }
+        }
+      }
+    },
+    "Installed": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "설치됨"
+          }
+        }
+      }
+    },
+    "JPG now": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "JPG만 지금"
+          }
+        }
+      }
+    },
+    "Keep logs up to": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "로그 보관 용량"
+          }
+        }
+      }
+    },
+    "Language": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "언어"
+          }
+        }
+      }
+    },
+    "Later": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "나중에"
+          }
+        }
+      }
+    },
+    "Leave this off until the photos are in Lightroom.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lightroom으로 가져오기 전에는 사용하지 마십시오."
+          }
+        }
+      }
+    },
+    "Leaves room for other apps on slow Wi-Fi. You can also turn this on or off while uploading. Not available when a proxy is set.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "느린 Wi-Fi에서 다른 앱이 쓸 대역폭을 남깁니다. 업로드 중에도 켜고 끌 수 있습니다. 프록시를 설정했으면 사용할 수 없습니다."
+          }
+        }
+      }
+    },
+    "Lightroom": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lightroom"
+          }
+        }
+      }
+    },
+    "Lightroom already has this date folder on the NAS. Move it in Lightroom instead.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "NAS에 같은 날짜 폴더가 이미 Lightroom에 있음. Lightroom에서 직접 이동하십시오."
+          }
+        }
+      }
+    },
+    "Lightroom also opens its import window when a card is inserted.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "카드를 넣으면 Lightroom 가져오기 창도 함께 열립니다."
+          }
+        }
+      }
+    },
+    "Lightroom didn’t quit. If Lightroom asks about running tasks, choose Quit, then try again.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lightroom이 종료되지 않았습니다. 실행 중인 작업을 묻는 창이 열려 있으면 ‘종료’를 선택한 후 다시 시도하십시오."
+          }
+        }
+      }
+    },
+    "Lightroom isn’t open. Photos are added the next time it opens.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lightroom이 실행 중이 아닙니다. 다음에 실행하면 추가됩니다."
+          }
+        }
+      }
+    },
+    "Lightroom manages this folder from a different place. Move it in Lightroom instead.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lightroom이 다른 위치 기준으로 관리하는 폴더임. Lightroom에서 직접 이동하십시오."
+          }
+        }
+      }
+    },
+    "Lightroom quits while the catalog is updated, then opens again.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "카탈로그를 변경하는 동안 Lightroom이 종료되었다가 다시 실행됩니다."
+          }
+        }
+      }
+    },
+    "Lightroom still has the catalog open.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lightroom이 아직 카탈로그를 사용 중임"
+          }
+        }
+      }
+    },
+    "Lightroom: %lld of %lld added": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lightroom: %1$lld/%2$lld개 추가됨"
+          }
+        }
+      }
+    },
+    "Lightroom: the import window is open. Choose Add, then Import, so files stay where they are.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lightroom: 가져오기 창이 열렸습니다. 파일이 이동되지 않도록 ‘추가’를 선택한 후 가져오십시오."
+          }
+        }
+      }
+    },
+    "Lightroom: waiting until Lightroom opens": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lightroom: 실행되면 추가 예정"
+          }
+        }
+      }
+    },
+    "Limit speed to %@": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "속도 제한 (%@)"
+          }
+        }
+      }
+    },
+    "Limit upload speed": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "업로드 속도 제한"
+          }
+        }
+      }
+    },
+    "Live Photos": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Live Photo"
+          }
+        }
+      }
+    },
+    "Location access": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "위치 접근"
+          }
+        }
+      }
+    },
+    "Location access is needed to see Wi-Fi names": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wi-Fi 이름을 확인하려면 위치 접근 권한이 필요함"
+          }
+        }
+      }
+    },
+    "Log": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "로그"
+          }
+        }
+      }
+    },
+    "Log detail": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "로그 수준"
+          }
+        }
+      }
+    },
+    "Logs": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "로그"
+          }
+        }
+      }
+    },
+    "Looking through the card…": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "카드 확인 중…"
+          }
+        }
+      }
+    },
+    "Measuring speed…": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "속도 측정 중…"
+          }
+        }
+      }
+    },
+    "More is faster on a good connection. On slow Wi-Fi, 2 or 3 works better.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "연결이 빠르면 높일수록 빨라집니다. Wi-Fi가 느리면 2–3이 적당합니다."
+          }
+        }
+      }
+    },
+    "Move": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이동"
+          }
+        }
+      }
+    },
+    "Move Drive Copies to NAS…": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "드라이브 사본을 NAS로 이동…"
+          }
+        }
+      }
+    },
+    "Move ^[%lld folder](inflect: true) from %@ to %@?": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "폴더 %1$lld개를 %2$@에서 %3$@(으)로 이동하시겠습니까?"
+          }
+        }
+      }
+    },
+    "Move drive copies to the NAS when home": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "집에서 드라이브 사본을 NAS로 이동"
+          }
+        }
+      }
+    },
+    "Move failed": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이동 실패"
+          }
+        }
+      }
+    },
+    "Move to NAS": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "NAS로 이동"
+          }
+        }
+      }
+    },
+    "Moved to NAS": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "NAS로 이동 완료"
+          }
+        }
+      }
+    },
+    "Moved, but the original couldn’t be moved to the Trash: %@": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이동했지만 원본을 휴지통으로 옮기지 못함: %@"
+          }
+        }
+      }
+    },
+    "Moved: %@": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이동됨: %@"
+          }
+        }
+      }
+    },
+    "Moving to %@…": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@(으)로 이동 중…"
+          }
+        }
+      }
+    },
+    "NAS address": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "NAS 주소"
+          }
+        }
+      }
+    },
+    "Network": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "네트워크"
+          }
+        }
+      }
+    },
+    "Network: Away": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "네트워크: 외부"
+          }
+        }
+      }
+    },
+    "Network: Home": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "네트워크: 집"
+          }
+        }
+      }
+    },
+    "Network: Unknown": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "네트워크: 확인 안 됨"
+          }
+        }
+      }
+    },
+    "New files appeared in this folder, so the original was kept.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "폴더에 새 파일이 생겨 원본을 유지함"
+          }
+        }
+      }
+    },
+    "Nintendo Switch data": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nintendo Switch 데이터"
+          }
+        }
+      }
+    },
+    "No Google account is signed in to gotohp. Sign in with gotohp, then try again.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "gotohp에 로그인된 Google 계정이 없습니다. gotohp에서 로그인한 후 다시 시도하십시오."
+          }
+        }
+      }
+    },
+    "No SD card": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SD 카드 없음"
+          }
+        }
+      }
+    },
+    "No account signed in": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "로그인된 계정 없음"
+          }
+        }
+      }
+    },
+    "Normal": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "보통"
+          }
+        }
+      }
+    },
+    "Not added to Lightroom": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lightroom에 추가되지 않음"
+          }
+        }
+      }
+    },
+    "Not allowed": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "허용 안 됨"
+          }
+        }
+      }
+    },
+    "Not connected": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "연결 안 됨"
+          }
+        }
+      }
+    },
+    "Not connected · connects automatically": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "연결 안 됨 · 자동으로 연결"
+          }
+        }
+      }
+    },
+    "Not copied because the card was removed.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "카드가 제거되어 복사되지 않음"
+          }
+        }
+      }
+    },
+    "Not copied because you stopped.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "중지로 복사되지 않음"
+          }
+        }
+      }
+    },
+    "Not copied.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "복사되지 않음"
+          }
+        }
+      }
+    },
+    "Not installed": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "설치 안 됨"
+          }
+        }
+      }
+    },
+    "Not uploaded because the card was removed.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "카드가 제거되어 업로드되지 않음"
+          }
+        }
+      }
+    },
+    "Not uploaded because you stopped.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "중지로 업로드되지 않음"
+          }
+        }
+      }
+    },
+    "Nothing new on this card": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "새 파일 없음"
+          }
+        }
+      }
+    },
+    "Off": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "꺼짐"
+          }
+        }
+      }
+    },
+    "One album per folder": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "폴더별로 앨범 생성"
+          }
+        }
+      }
+    },
+    "Open Docking at login": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "로그인 시 Docking 열기"
+          }
+        }
+      }
+    },
+    "Open Logs Folder": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "로그 폴더 열기"
+          }
+        }
+      }
+    },
+    "Open gotohp": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "gotohp 열기"
+          }
+        }
+      }
+    },
+    "Original": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "원본"
+          }
+        }
+      }
+    },
+    "Other files are erased too.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "다른 파일도 함께 지워집니다."
+          }
+        }
+      }
+    },
+    "Other files on this card": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "카메라 외 파일"
+          }
+        }
+      }
+    },
+    "Other files stay on the card.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "다른 파일은 카드에 그대로 남습니다."
+          }
+        }
+      }
+    },
+    "Pair by file name": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "파일 이름으로 짝 찾기"
+          }
+        }
+      }
+    },
+    "Pair photos with their videos": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "사진과 동영상 짝 맞추기"
+          }
+        }
+      }
+    },
+    "Photos are added where they were copied, without moving them. RAW and JPEG files with the same name are added as one photo.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "복사한 위치에서 이동하지 않고 추가합니다. 이름이 같은 RAW와 JPEG는 한 장으로 추가됩니다."
+          }
+        }
+      }
+    },
+    "Plug-in": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "플러그인"
+          }
+        }
+      }
+    },
+    "Preparing to copy…": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "복사 준비 중…"
+          }
+        }
+      }
+    },
+    "Proxy": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "프록시"
+          }
+        }
+      }
+    },
+    "Put everything in one album": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "하나의 앨범에 추가"
+          }
+        }
+      }
+    },
+    "Quality": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "화질"
+          }
+        }
+      }
+    },
+    "Quit Docking": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Docking 종료"
+          }
+        }
+      }
+    },
+    "Quitting Lightroom…": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lightroom 종료 중…"
+          }
+        }
+      }
+    },
+    "Recommended on slow connections. RAW files and videos are uploaded from the copy when you’re home.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "인터넷이 느릴 때 추천합니다. RAW와 동영상은 집에 오면 복사본에서 업로드합니다."
+          }
+        }
+      }
+    },
+    "Recommended on slow connections. RAW files and videos stay on the card until you upload them.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "인터넷이 느릴 때 추천합니다. RAW와 동영상은 다음에 카드를 넣을 때 업로드합니다."
+          }
+        }
+      }
+    },
+    "Reinstall": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "다시 설치"
+          }
+        }
+      }
+    },
+    "Restart": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "재시작"
+          }
+        }
+      }
+    },
+    "Right now": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "현재 상태"
+          }
+        }
+      }
+    },
+    "Running": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "실행 중"
+          }
+        }
+      }
+    },
+    "SD card inserted": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SD 카드 감지됨"
+          }
+        }
+      }
+    },
+    "SD card: %@": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SD 카드: %@"
+          }
+        }
+      }
+    },
+    "SD cards have no Trash, so this can’t be undone. Other files stay on the card.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SD 카드에는 휴지통이 없어 되돌릴 수 없습니다. 다른 파일은 그대로 남습니다."
+          }
+        }
+      }
+    },
+    "Same as Mac": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "시스템 설정 사용"
+          }
+        }
+      }
+    },
+    "Settings…": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "설정…"
+          }
+        }
+      }
+    },
+    "Show": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "보기"
+          }
+        }
+      }
+    },
+    "Show Progress": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "진행 상황 보기"
+          }
+        }
+      }
+    },
+    "Show in Finder": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Finder에서 보기"
+          }
+        }
+      }
+    },
+    "Sign in with gotohp first.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "gotohp에서 먼저 로그인하십시오."
+          }
+        }
+      }
+    },
+    "Signed in to gotohp": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "gotohp에 로그인된 계정"
+          }
+        }
+      }
+    },
+    "Skip folders": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "제외할 폴더"
+          }
+        }
+      }
+    },
+    "Skipped by gotohp.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "gotohp에서 건너뜀"
+          }
+        }
+      }
+    },
+    "Some files aren’t on the NAS, so the original was kept. Try moving again.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "NAS에 없는 파일이 있어 원본을 그대로 두었습니다. 다시 옮기십시오."
+          }
+        }
+      }
+    },
+    "Some folders need attention": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "일부 폴더 확인 필요"
+          }
+        }
+      }
+    },
+    "Speed limit": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "제한 속도"
+          }
+        }
+      }
+    },
+    "Start": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "시작"
+          }
+        }
+      }
+    },
+    "State": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "실행 상태"
+          }
+        }
+      }
+    },
+    "Status": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "상태"
+          }
+        }
+      }
+    },
+    "Stop": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "중지"
+          }
+        }
+      }
+    },
+    "Stopped": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "중지됨"
+          }
+        }
+      }
+    },
+    "Stopping…": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "중지하는 중…"
+          }
+        }
+      }
+    },
+    "Storage saver": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "저장 공간 절약"
+          }
+        }
+      }
+    },
+    "Take the date from the file name": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "파일 이름에서 날짜 가져오기"
+          }
+        }
+      }
+    },
+    "The NAS folder isn’t in the Lightroom catalog yet.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "NAS 폴더가 아직 Lightroom 카탈로그에 없음"
+          }
+        }
+      }
+    },
+    "The card was removed partway": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "작업 중 카드 제거됨"
+          }
+        }
+      }
+    },
+    "The card will be named %@.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "카드 이름은 %@로 지정됩니다."
+          }
+        }
+      }
+    },
+    "The catalog check failed, so the backup was restored.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "카탈로그 검사에 실패하여 백업으로 복원함"
+          }
+        }
+      }
+    },
+    "The copy didn’t match the original.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "복사본이 원본과 일치하지 않음"
+          }
+        }
+      }
+    },
+    "The copy disappeared from the destination. Check the connection, then try again.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "복사한 파일이 대상 위치에 없습니다. 연결 상태를 확인한 후 다시 시도하십시오."
+          }
+        }
+      }
+    },
+    "The new language shows up after a restart.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "재시작하면 언어가 변경됩니다."
+          }
+        }
+      }
+    },
+    "The year folder isn’t in Lightroom on the NAS yet. Move it in Lightroom instead.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "NAS의 연도 폴더가 아직 Lightroom에 없음. Lightroom에서 직접 이동하십시오."
+          }
+        }
+      }
+    },
+    "This folder has subfolders. Move it in Lightroom instead.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "하위 폴더가 있음. Lightroom에서 직접 이동하십시오."
+          }
+        }
+      }
+    },
+    "Updating the Lightroom catalog…": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lightroom 카탈로그 변경 중…"
+          }
+        }
+      }
+    },
+    "Upload This Card": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이 카드 업로드"
+          }
+        }
+      }
+    },
+    "Upload Waiting Files Now": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "대기 중인 파일 지금 업로드"
+          }
+        }
+      }
+    },
+    "Upload again even if already uploaded": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이미 업로드한 파일도 다시 업로드"
+          }
+        }
+      }
+    },
+    "Upload right away": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "바로 업로드"
+          }
+        }
+      }
+    },
+    "Upload to Google Photos": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Google 포토에 업로드"
+          }
+        }
+      }
+    },
+    "Upload to Google Photos later when away": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "외부에서는 Google 포토 업로드를 나중에 진행"
+          }
+        }
+      }
+    },
+    "Upload unpaired files too": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "짝이 없는 파일도 업로드"
+          }
+        }
+      }
+    },
+    "Uploading %lld of %lld": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "업로드 중(%1$lld/%2$lld)"
+          }
+        }
+      }
+    },
+    "Uploading to %@…": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@에 업로드 중…"
+          }
+        }
+      }
+    },
+    "Uploads count against your Google storage.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "업로드한 파일이 Google 저장용량에 포함됩니다."
+          }
+        }
+      }
+    },
+    "Uploads don’t use your Google storage, even in original quality.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "원본 화질로 업로드해도 Google 저장용량을 사용하지 않습니다."
+          }
+        }
+      }
+    },
+    "Uploads everything from the copy when you’re home.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "집에 오면 복사본에서 전부 업로드합니다."
+          }
+        }
+      }
+    },
+    "Uploads everything now, including RAW files and videos.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RAW와 동영상까지 전부 지금 업로드합니다."
+          }
+        }
+      }
+    },
+    "Use Google storage": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Google 저장용량 사용"
+          }
+        }
+      }
+    },
+    "Use Tailscale when Wi-Fi names aren’t available": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wi-Fi 이름을 알 수 없으면 Tailscale로 확인"
+          }
+        }
+      }
+    },
+    "Use gotohp’s account": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "gotohp 계정 사용"
+          }
+        }
+      }
+    },
+    "Verify each copy": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "복사본 검증"
+          }
+        }
+      }
+    },
+    "Verifying %@": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "검증 중: %@"
+          }
+        }
+      }
+    },
+    "Waiting": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "대기 중"
+          }
+        }
+      }
+    },
+    "Warnings and errors": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "경고 및 오류"
+          }
+        }
+      }
+    },
+    "When": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "시기"
+          }
+        }
+      }
+    },
+    "When a card is inserted": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "카드를 넣으면"
+          }
+        }
+      }
+    },
+    "Wi-Fi %@ is nearby": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wi-Fi %@ 감지됨"
+          }
+        }
+      }
+    },
+    "^[%lld file](inflect: true) checked · %@": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "파일 %lld개 확인됨 · %@"
+          }
+        }
+      }
+    },
+    "^[%lld file](inflect: true) deleted": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "파일 %lld개 삭제됨"
+          }
+        }
+      }
+    },
+    "^[%lld file](inflect: true) missing from where they were copied": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "복사한 곳에 없는 파일 %lld개"
+          }
+        }
+      }
+    },
+    "^[%lld file](inflect: true) not copied": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "복사되지 않은 파일 %lld개"
+          }
+        }
+      }
+    },
+    "^[%lld file](inflect: true) not uploaded to Google Photos": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Google 포토에 업로드되지 않은 파일 %lld개"
+          }
+        }
+      }
+    },
+    "^[%lld folder](inflect: true) will move to the NAS when you’re home": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "집에서 폴더 %lld개를 NAS로 이동 예정"
+          }
+        }
+      }
+    },
+    "^[%lld job](inflect: true)": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld개 작업"
+          }
+        }
+      }
+    },
+    "^[%lld new file](inflect: true) · %@": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "새 파일 %1$lld개 · %2$@"
+          }
+        }
+      }
+    },
+    "^[%lld other file](inflect: true)": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "기타 %lld개"
+          }
+        }
+      }
+    },
+    "^[%lld other file](inflect: true) in camera folders": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "카메라 폴더의 기타 파일 %lld개"
+          }
+        }
+      }
+    },
+    "^[%lld photo](inflect: true)": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "사진 %lld장"
+          }
+        }
+      }
+    },
+    "^[%lld upload](inflect: true) · ^[%lld folder](inflect: true)": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "업로드 %1$lld개 · 폴더 %2$lld개"
+          }
+        }
+      }
+    },
+    "^[%lld upload](inflect: true), ^[%lld folder](inflect: true) waiting": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "업로드 %1$lld개, 폴더 %2$lld개 대기 중"
+          }
+        }
+      }
+    },
+    "^[%lld video](inflect: true)": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "동영상 %lld개"
+          }
+        }
+      }
+    },
+    "about %@": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "약 %@"
+          }
+        }
+      }
+    },
+    "avg %@": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "평균 %@"
+          }
+        }
+      }
+    },
+    "e.g. SD card": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "예: SD 카드"
+          }
+        }
+      }
+    },
+    "gotohp didn’t report this file.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "gotohp가 결과를 반환하지 않음"
+          }
+        }
+      }
+    },
+    "gotohp is set to %@, which Docking won’t upload to. Pick your own account in Settings.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "gotohp가 %@ 계정으로 설정되어 있어 업로드하지 않았습니다. 설정에서 계정을 선택하십시오."
+          }
+        }
+      }
+    },
+    "gotohp is signed in to an account Docking won’t use.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "gotohp에 로그인된 계정은 사용할 수 없습니다."
+          }
+        }
+      }
+    },
+    "gotohp isn’t installed. Put gotohp.app in Applications, then try again.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "gotohp를 찾을 수 없습니다. 응용 프로그램 폴더에 gotohp.app을 설치한 후 다시 시도하십시오."
+          }
+        }
+      }
+    },
+    "gotohp stopped before uploading anything. Open the log to see why.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "gotohp가 파일을 업로드하기 전에 종료되었습니다. 로그에서 원인을 확인하십시오."
+          }
+        }
+      }
+    },
+    "gotohp stopped partway": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "gotohp가 중간에 종료됨"
+          }
+        }
+      }
+    },
+    "not connected": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "연결 안 됨"
+          }
+        }
+      }
+    },
+    "will connect": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "시작하면 연결"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

@@ -1,0 +1,64 @@
+name: Docking
+options:
+  bundleIdPrefix: com.marierie
+  deploymentTarget:
+    macOS: "15.0"
+  createIntermediateGroups: true
+  developmentLanguage: en
+
+packages:
+  PermissionFlow:
+    url: https://github.com/jaywcjlove/PermissionFlow
+    exactVersion: 2.11.2
+
+settings:
+  base:
+    PRODUCT_NAME: Docking
+    MARKETING_VERSION: "0.2.0"
+    CURRENT_PROJECT_VERSION: "2"
+    SWIFT_VERSION: "6.0"
+    SWIFT_DEFAULT_ACTOR_ISOLATION: MainActor
+    SWIFT_APPROACHABLE_CONCURRENCY: YES
+    SWIFT_STRICT_CONCURRENCY: complete
+    MACOSX_DEPLOYMENT_TARGET: "15.0"
+    CODE_SIGN_STYLE: Manual
+    CODE_SIGN_IDENTITY: "-"
+    ENABLE_HARDENED_RUNTIME: NO
+    LOCALIZATION_PREFERS_STRING_CATALOGS: YES
+    SWIFT_EMIT_LOC_STRINGS: YES
+
+targets:
+  Docking:
+    type: application
+    platform: macOS
+    sources:
+      - path: App
+      - path: LightroomPlugin/Docking.lrplugin
+        type: folder
+        buildPhase: resources
+    dependencies:
+      - package: PermissionFlow
+        product: SystemSettingsKit
+      - sdk: CoreWLAN.framework
+      - sdk: NetFS.framework
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.marierie.docking
+        GENERATE_INFOPLIST_FILE: NO
+        INFOPLIST_FILE: App/Resources/Info.plist
+    info:
+      path: App/Resources/Info.plist
+      properties:
+        CFBundleName: Docking
+        CFBundleDisplayName: Docking
+        CFBundleIdentifier: com.marierie.docking
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleDevelopmentRegion: en
+        CFBundleLocalizations: [en, ko]
+        LSUIElement: true
+        LSApplicationCategoryType: public.app-category.photography
+        NSRemovableVolumesUsageDescription: "Docking reads photos and videos from SD cards to upload them."
+        NSNetworkVolumesUsageDescription: "Docking copies photos to your NAS."
+        NSLocationUsageDescription: "Docking reads nearby Wi-Fi names to tell when you’re home."
+        NSLocationWhenInUseUsageDescription: "Docking reads nearby Wi-Fi names to tell when you’re home."
