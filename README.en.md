@@ -65,3 +65,7 @@ On first launch, open Settings from the menu bar icon and set these first.
 - **It renames SD cards by capacity.** A 256GB card becomes `256GB`, a 1TB card becomes `1TB`. Only cards in a card slot are renamed; USB-connected cameras are left alone.
 - **Choosing format when emptying a card erases the whole card.** It's only allowed after re-checking that the same files exist at the copy location right now, but files outside camera folders like `DCIM` are erased too, so read the list on the cleanup screen. Deleting camera files only leaves other files in place.
 - The Lightroom catalog location is only changed while Lightroom is closed. Before changing it, a backup is made in a `Docking Backups` folder next to the catalog (last 3 kept).
+
+## License
+
+[MIT](LICENSE)
