@@ -34,6 +34,8 @@ final class AppSettings {
     var verifyCopies: Bool { didSet { defaults.set(verifyCopies, forKey: "verifyCopies") } }
     /// 복사한 사진을 라이트룸 클래식에 등록할지.
     var lightroomEnabled: Bool { didSet { defaults.set(lightroomEnabled, forKey: "lightroomEnabled") } }
+    /// 라이트룸에 끝내 못 넣은 작업이 있으면 실행할 셸 명령. 비어 있으면 알리지 않는다.
+    var lightroomAlertCommand: String { didSet { defaults.set(lightroomAlertCommand, forKey: "lightroomAlertCommand") } }
     /// 집 Wi-Fi 이름. 근처에 하나라도 보이면 집으로 본다.
     var homeNetworks: [String] { didSet { defaults.set(homeNetworks, forKey: "homeNetworks") } }
     /// Wi-Fi 이름을 못 읽으면 Tailscale로 NAS에 내부 주소로 붙어 있는지 본다.
@@ -80,6 +82,7 @@ final class AppSettings {
         lastCopyDestination = last == "none" ? nil : (CopyDestinationKind(rawValue: last ?? "") ?? .nas)
         verifyCopies = d.object(forKey: "verifyCopies") as? Bool ?? true
         lightroomEnabled = d.object(forKey: "lightroomEnabled") as? Bool ?? true
+        lightroomAlertCommand = d.string(forKey: "lightroomAlertCommand") ?? ""
         logRetentionMB = d.object(forKey: "logRetentionMB") as? Int ?? LogStore.defaultRetentionMB
         homeNetworks = d.stringArray(forKey: "homeNetworks") ?? []
         useTailscaleFallback = d.object(forKey: "useTailscaleFallback") as? Bool ?? true

@@ -3,10 +3,11 @@ return {
   LrSdkMinimumVersion = 10.0,
   LrToolkitIdentifier = "com.marierie.docking",
   LrPluginName = "Docking",
-  LrPluginInfoUrl = "https://github.com/devuterian/docking",
+  LrPluginInfoUrl = "https://github.com/devuterian",
   URLHandler = "URLHandler.lua",
+  LrInitPlugin = "Init.lua",
   LrLibraryMenuItems = {
     { title = LOC "$$$/Docking/Menu/ImportWaiting=Import Waiting Docking Folders", file = "MenuImportWaiting.lua" },
   },
-  VERSION = { major = 0, minor = 3, revision = 1 },
+  VERSION = { major = 0, minor = 3, revision = 3 },
 }

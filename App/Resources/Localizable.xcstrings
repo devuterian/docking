@@ -131,6 +131,16 @@
         }
       }
     },
+    "%lld of %lld are missing": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%2$lld개 중 %1$lld개가 빠졌어요"
+          }
+        }
+      }
+    },
     "%lld of %lld · %@ of %@": {
       "localizations": {
         "ko": {
@@ -267,6 +277,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "앨범 이름"
+          }
+        }
+      }
+    },
+    "Alert when an import fails": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "가져오기 실패 알림"
           }
         }
       }
@@ -441,6 +461,16 @@
         }
       }
     },
+    "Can’t find the folder: %@": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "폴더를 찾을 수 없어요: %@"
+          }
+        }
+      }
+    },
     "Can’t format yet: %@": {
       "localizations": {
         "ko": {
@@ -591,6 +621,16 @@
         }
       }
     },
+    "Command": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "명령"
+          }
+        }
+      }
+    },
     "Connected": {
       "localizations": {
         "ko": {
@@ -737,6 +777,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "%@에 복사 중…"
+          }
+        }
+      }
+    },
+    "Couldn’t add all photos to Lightroom": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lightroom에 사진을 다 넣지 못했어요"
           }
         }
       }
@@ -941,6 +991,26 @@
         }
       }
     },
+    "Docking tries again when the drive is connected.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "드라이브가 연결되면 Docking이 다시 시도해요."
+          }
+        }
+      }
+    },
+    "Docking tries waiting imports again when a drive is connected. If photos still aren’t added, it runs this command once. The title and message are in $DOCKING_ALERT_TITLE and $DOCKING_ALERT_MESSAGE. Leave it empty to turn off alerts.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "드라이브가 연결되면 Docking이 밀린 가져오기를 다시 해요. 그래도 사진이 들어가지 않으면 이 명령을 한 번 실행해요. 제목과 내용은 $DOCKING_ALERT_TITLE, $DOCKING_ALERT_MESSAGE에 들어 있어요. 비워 두면 알리지 않아요."
+          }
+        }
+      }
+    },
     "Don’t add to an album": {
       "localizations": {
         "ko": {
@@ -1007,6 +1077,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "모든 복사본을 확인한 다음 카드를 지웁니다"
+          }
+        }
+      }
+    },
+    "Error: %@": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "오류: %@"
           }
         }
       }
@@ -1127,6 +1207,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "업로드와 복사를 마친 다음 다시 시도하십시오."
+          }
+        }
+      }
+    },
+    "Folders: %@": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "폴더: %@"
           }
         }
       }
@@ -1341,6 +1431,26 @@
         }
       }
     },
+    "Import the folder again in Lightroom Classic.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lightroom Classic에서 그 폴더를 다시 가져와 주세요."
+          }
+        }
+      }
+    },
+    "Import the folder again in Lightroom Classic. If you set the import option to Add, Docking imports without the window next time.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lightroom Classic에서 그 폴더를 다시 가져와 주세요. 가져오기 설정을 \"추가\"로 두면 다음부터는 창 없이 들어가요."
+          }
+        }
+      }
+    },
     "In Lightroom Classic, open Settings > General and turn off “Show import dialog when a memory card is detected”.": {
       "localizations": {
         "ko": {
@@ -1457,6 +1567,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Lightroom"
+          }
+        }
+      }
+    },
+    "Lightroom Classic was closed or hasn’t processed the job yet.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lightroom Classic이 꺼져 있었거나 아직 처리하지 않았어요."
           }
         }
       }
@@ -1627,6 +1747,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "로그 수준"
+          }
+        }
+      }
+    },
+    "Log: %@": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "로그: %@"
           }
         }
       }
@@ -2011,6 +2141,16 @@
         }
       }
     },
+    "Only %lld of %lld were added": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%2$lld개 중 %1$lld개만 들어갔어요"
+          }
+        }
+      }
+    },
     "Open Docking at login": {
       "localizations": {
         "ko": {
@@ -2107,6 +2247,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "복사한 위치에서 이동하지 않고 추가합니다. 이름이 같은 RAW와 JPEG는 한 장으로 추가됩니다."
+          }
+        }
+      }
+    },
+    "Photos aren’t in Lightroom yet": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lightroom에 아직 사진을 넣지 못했어요"
           }
         }
       }
@@ -2377,6 +2527,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "일부 폴더 확인 필요"
+          }
+        }
+      }
+    },
+    "Some photos weren’t added from the import window": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "가져오기 창에서 사진이 다 들어가지 않았어요"
           }
         }
       }
@@ -2967,6 +3127,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "예: SD 카드"
+          }
+        }
+      }
+    },
+    "e.g. ~/bin/notify.sh": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "예: ~/bin/notify.sh"
           }
         }
       }

@@ -35,6 +35,16 @@ struct LightroomSettingsPane: View {
                     .foregroundStyle(.secondary)
             }
 
+            Section {
+                TextField("Command", text: $settings.lightroomAlertCommand, prompt: Text("e.g. ~/bin/notify.sh"))
+                    .font(.body.monospaced())
+            } header: {
+                Text("Alert when an import fails")
+            } footer: {
+                Text("Docking tries waiting imports again when a drive is connected. If photos still aren’t added, it runs this command once. The title and message are in $DOCKING_ALERT_TITLE and $DOCKING_ALERT_MESSAGE. Leave it empty to turn off alerts.")
+                    .foregroundStyle(.secondary)
+            }
+
             if showsCardDialog {
                 Section {
                     Label("Lightroom also opens its import window when a card is inserted.", systemImage: "exclamationmark.triangle")

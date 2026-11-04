@@ -105,6 +105,15 @@ local function runJob(jobId, report)
   report("CATALOG " .. tostring(catalog:getPath()))
   local mode, folders, files = readJob(jobPath)
 
+  -- 밖이라 NAS가 안 붙었거나 드라이브가 빠져 있으면 폴더를 못 읽는다. 실패로 끝내지 않고 대기로 돌려서
+  -- 드라이브가 다시 붙었을 때 Docking이 다시 알리게 한다.
+  for _, folder in ipairs(folders) do
+    if LrFileUtils.exists(folder) ~= "directory" then
+      report("WAIT unavailable " .. folder)
+      return "wait"
+    end
+  end
+
   if mode == "ui" then
     -- 설정이 안전하지 않으면 창 없이 가져오지 않는다. 가져오기 창을 열어 사용자가 "추가"를 고르게 한다.
     local parent = folders[1] and LrPathUtils.parent(folders[1]) or nil
@@ -224,8 +233,25 @@ function DockingImport.run(jobId)
     out:write(line .. "\n")
     out:flush()
   end
-  local ok, err = LrTasks.pcall(runJob, jobId, report)
-  if not ok then report("ERROR " .. tostring(err)) end
+  -- 예상 못 한 오류는 30초 쉬고 두 번 더 해 본다. 이미 들어간 파일은 다시 넣지 않으니 처음부터 다시 해도 된다.
+  local tries = 3
+  for try = 1, tries do
+    local ok, outcome = LrTasks.pcall(runJob, jobId, report)
+    if ok and outcome == "wait" then
+      -- 결과를 지워서 아직 안 한 작업으로 남긴다.
+      out:close()
+      LrFileUtils.delete(resultPath)
+      busy = false
+      return
+    end
+    if ok then break end
+    if try == tries then
+      report("ERROR " .. tostring(outcome))
+    else
+      report("RETRY try=" .. try .. " " .. tostring(outcome))
+      LrTasks.sleep(30)
+    end
+  end
   report("DONE")
   out:close()
   busy = false
@@ -259,6 +285,26 @@ function DockingImport.select(jobId)
     out:write("DONE\n")
     out:close()
   end
+end
+
+-- 작업 파일의 file 줄에 있는 사진이 지금 카탈로그에 있는지 센다. 결과는 <id>.verify에 남긴다.
+-- 가져오기 창만 열어 준 작업은 사용자가 다 넣었는지 알 수 없어서, Docking이 나중에 이걸로 확인한다.
+function DockingImport.verify(jobId)
+  local base = jobsDir()
+  local jobPath = base .. "/" .. jobId .. ".txt"
+  if not LrFileUtils.exists(jobPath) then return end
+  local _, _, files = readJob(jobPath)
+  local catalog = LrApplication.activeCatalog()
+  local found, missing = 0, {}
+  for _, path in ipairs(files) do
+    if catalog:findPhotoByPath(path) then found = found + 1 else missing[#missing + 1] = path end
+  end
+  local out = io.open(base .. "/" .. jobId .. ".verify", "w")
+  if not out then return end
+  out:write("FOUND " .. found .. " expected=" .. #files .. "\n")
+  for _, path in ipairs(missing) do out:write("MISSING " .. path .. "\n") end
+  out:write("DONE\n")
+  out:close()
 end
 
 -- 대기 중인 작업(끝나지 않은 것)을 전부 차례로 처리한다.

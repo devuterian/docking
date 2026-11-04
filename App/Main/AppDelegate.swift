@@ -8,6 +8,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
     private var statusMenu: StatusMenu?
     private var lightroomObserver: NSObjectProtocol?
     private var lightroomQuitObserver: NSObjectProtocol?
+    private let lightroomRetry = LightroomRetry()
 
     static func main() {
         let app = NSApplication.shared
