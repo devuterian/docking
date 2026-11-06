@@ -19,7 +19,7 @@ final class HomeDetector {
         monitor.pathUpdateHandler = { [weak self] _ in
             Task { @MainActor in self?.scheduleCheck() }
         }
-        monitor.start(queue: DispatchQueue(label: "com.marierie.docking.network"))
+        monitor.start(queue: DispatchQueue(label: "com.marierie.docking.oss.network"))
         scheduleCheck()
     }
 

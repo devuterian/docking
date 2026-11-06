@@ -1,7 +1,7 @@
 import AppKit
 
 /// Docking 플러그인을 통해 라이트룸 클래식에 사진을 등록한다.
-/// 작업 파일을 쓰고 `lightroom://com.marierie.docking/import?job=…`을 열면 플러그인이 가져오기를 실행한다.
+/// 작업 파일을 쓰고 `lightroom://com.marierie.docking.oss/import?job=…`을 열면 플러그인이 가져오기를 실행한다.
 enum LightroomBridge {
     nonisolated static let bundleID = "com.adobe.LightroomClassicCC7"
     static let pluginName = "Docking.lrplugin"
@@ -91,7 +91,7 @@ enum LightroomBridge {
     static func send(_ job: LightroomJob?) {
         var components = URLComponents()
         components.scheme = "lightroom"
-        components.host = "com.marierie.docking"
+        components.host = "com.marierie.docking.oss"
         components.path = "/import"
         if let job { components.queryItems = [URLQueryItem(name: "job", value: job.id)] }
         guard let url = components.url else { return }

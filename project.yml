@@ -43,7 +43,7 @@ targets:
       - sdk: NetFS.framework
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: com.marierie.docking
+        PRODUCT_BUNDLE_IDENTIFIER: com.marierie.docking.oss
         GENERATE_INFOPLIST_FILE: NO
         INFOPLIST_FILE: App/Resources/Info.plist
     info:
@@ -51,7 +51,7 @@ targets:
       properties:
         CFBundleName: Docking
         CFBundleDisplayName: Docking
-        CFBundleIdentifier: com.marierie.docking
+        CFBundleIdentifier: com.marierie.docking.oss
         CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
         CFBundleShortVersionString: "$(MARKETING_VERSION)"
         CFBundleDevelopmentRegion: en

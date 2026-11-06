@@ -13,7 +13,7 @@ nonisolated final class UploadThrottle: Sendable {
     }
 
     private let listener: NWListener
-    private let queue = DispatchQueue(label: "com.marierie.docking.upload-throttle")
+    private let queue = DispatchQueue(label: "com.marierie.docking.oss.upload-throttle")
     private let bucket = Mutex(Bucket())
 
     init() throws {

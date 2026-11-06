@@ -134,7 +134,7 @@ final class LightroomRetry {
         try? fm.removeItem(at: verifyURL)
         var components = URLComponents()
         components.scheme = "lightroom"
-        components.host = "com.marierie.docking"
+        components.host = "com.marierie.docking.oss"
         components.path = "/verify"
         components.queryItems = [URLQueryItem(name: "job", value: id)]
         guard let url = components.url else { return nil }

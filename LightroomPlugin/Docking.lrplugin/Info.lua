@@ -1,7 +1,7 @@
 return {
   LrSdkVersion = 13.0,
   LrSdkMinimumVersion = 10.0,
-  LrToolkitIdentifier = "com.marierie.docking",
+  LrToolkitIdentifier = "com.marierie.docking.oss",
   LrPluginName = "Docking",
   LrPluginInfoUrl = "https://github.com/devuterian",
   URLHandler = "URLHandler.lua",
