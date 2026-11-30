@@ -26,7 +26,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "이 Mac과 같은 공유기에서 %@에 연결됨"
+            "value": "이 Mac과 같은 공유기에서 %@에 연결돼 있어요"
           }
         }
       }
@@ -36,7 +36,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "%@에 인터넷을 통해 연결됨"
+            "value": "%@에 인터넷을 통해 연결돼 있어요"
           }
         }
       }
@@ -156,7 +156,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "같은 이름의 다른 파일이 이미 있음"
+            "value": "같은 이름의 다른 파일이 이미 있어요"
           }
         }
       }
@@ -646,7 +646,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "로컬 네트워크에서 %@에 직접 연결됨"
+            "value": "로컬 네트워크에서 %@에 직접 연결돼 있어요"
           }
         }
       }
@@ -846,7 +846,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lightroom 카탈로그를 읽을 수 없음"
+            "value": "Lightroom 카탈로그를 읽을 수 없어요"
           }
         }
       }
@@ -866,7 +866,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "현재 위치를 확인할 수 없음"
+            "value": "현재 위치를 확인할 수 없어요"
           }
         }
       }
@@ -876,7 +876,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "카탈로그를 변경할 수 없음"
+            "value": "카탈로그를 변경할 수 없어요"
           }
         }
       }
@@ -1406,7 +1406,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "집 Wi-Fi가 근처에 없음"
+            "value": "집 Wi-Fi가 근처에 없어요"
           }
         }
       }
@@ -1726,7 +1726,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wi-Fi 이름을 확인하려면 위치 접근 권한이 필요함"
+            "value": "Wi-Fi 이름을 확인하려면 위치 접근 권한이 필요해요"
           }
         }
       }
@@ -1956,7 +1956,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "폴더에 새 파일이 생겨 원본을 유지함"
+            "value": "폴더에 새 파일이 생겨서 원본을 유지했어요"
           }
         }
       }
@@ -2016,7 +2016,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lightroom에 추가되지 않음"
+            "value": "Lightroom에 추가하지 못했어요"
           }
         }
       }
@@ -2056,7 +2056,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "카드가 제거되어 복사되지 않음"
+            "value": "카드가 제거되어 복사하지 못했어요"
           }
         }
       }
@@ -2066,7 +2066,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "중지로 복사되지 않음"
+            "value": "중지해서 복사하지 못했어요"
           }
         }
       }
@@ -2076,7 +2076,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "복사되지 않음"
+            "value": "복사하지 못했어요"
           }
         }
       }
@@ -2096,7 +2096,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "카드가 제거되어 업로드되지 않음"
+            "value": "카드가 제거되어 업로드하지 못했어요"
           }
         }
       }
@@ -2106,7 +2106,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "중지로 업로드되지 않음"
+            "value": "중지해서 업로드하지 못했어요"
           }
         }
       }
@@ -2636,7 +2636,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "NAS 폴더가 아직 Lightroom 카탈로그에 없음"
+            "value": "NAS 폴더가 아직 Lightroom 카탈로그에 없어요"
           }
         }
       }
@@ -2666,7 +2666,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "카탈로그 검사에 실패하여 백업으로 복원함"
+            "value": "카탈로그 검사에 실패해서 백업으로 복원했어요"
           }
         }
       }
@@ -2676,7 +2676,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "복사본이 원본과 일치하지 않음"
+            "value": "복사본이 원본과 일치하지 않아요"
           }
         }
       }
@@ -3146,7 +3146,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "gotohp가 결과를 반환하지 않음"
+            "value": "gotohp가 이 파일의 결과를 알려 주지 않았어요"
           }
         }
       }
