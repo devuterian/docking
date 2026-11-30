@@ -6,7 +6,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$@의 공간이 부족합니다. %2$@가 필요하지만 %3$@만 남아 있습니다."
+            "value": "%1$@의 공간이 부족해요. %2$@가 필요하지만 %3$@만 남아 있어요."
           }
         }
       }
@@ -46,7 +46,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$@에서 카드를 사용 중이라 포맷하지 못했습니다. %2$@을(를) 종료한 다음 다시 시도하십시오."
+            "value": "%1$@에서 카드를 사용 중이라 포맷하지 못했어요. %2$@을(를) 종료한 다음 다시 시도하세요."
           }
         }
       }
@@ -256,7 +256,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "설치한 후 Lightroom Classic을 한 번 재시작해야 플러그인이 적용됩니다."
+            "value": "설치한 뒤 Lightroom Classic을 한 번 재시작하면 플러그인이 적용돼요."
           }
         }
       }
@@ -336,7 +336,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "NAS에 이미 있어서 여기에 복사할 파일이 없습니다."
+            "value": "NAS에 이미 있어서 여기에 복사할 파일이 없어요."
           }
         }
       }
@@ -386,7 +386,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "외부에서는 카드를 로컬 드라이브에 복사합니다. 집에 돌아오면 사진을 업로드하고 폴더를 NAS로 이동한 후 Lightroom의 위치도 함께 변경합니다."
+            "value": "외부에서는 카드를 로컬 드라이브에 복사해요. 집에 돌아오면 사진을 업로드하고 폴더를 NAS로 옮기고, Lightroom의 위치도 함께 바꿔요."
           }
         }
       }
@@ -396,7 +396,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "외부 네트워크라 NAS 대신 %@에 복사합니다. 집에 오면 NAS로 옮깁니다."
+            "value": "외부 네트워크라 NAS 대신 %@에 복사해요. 집에 오면 NAS로 옮겨요."
           }
         }
       }
@@ -426,7 +426,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "카메라 파일은 삭제했지만 카드 이름을 %@로 바꾸지 못했습니다. Finder에서 직접 바꾸면 됩니다."
+            "value": "카메라 파일은 삭제했지만 카드 이름을 %@로 바꾸지 못했어요. Finder에서 직접 바꿀 수 있어요."
           }
         }
       }
@@ -576,7 +576,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lightroom에 추가하려면 복사 위치를 선택하십시오."
+            "value": "Lightroom에 추가하려면 복사 위치를 선택하세요."
           }
         }
       }
@@ -686,7 +686,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "복사한 위치 그대로 추가됩니다. RAW+JPEG는 한 장으로 묶입니다."
+            "value": "복사한 위치 그대로 추가돼요. RAW+JPEG는 한 장으로 묶여요."
           }
         }
       }
@@ -696,7 +696,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "복사본을 검증하지 않습니다. 더 빠르지만 손상된 파일을 찾을 수 없습니다."
+            "value": "복사본을 검증하지 않아요. 더 빠르지만 손상된 파일은 찾을 수 없어요."
           }
         }
       }
@@ -796,7 +796,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "%@에 연결할 수 없습니다. 전원과 연결 상태를 확인한 후 다시 시도하십시오."
+            "value": "%@에 연결할 수 없어요. 전원과 연결 상태를 확인한 뒤 다시 시도하세요."
           }
         }
       }
@@ -806,7 +806,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "파일을 만들 수 없습니다. 복사 위치에 쓸 수 있는지 확인하십시오."
+            "value": "파일을 만들 수 없어요. 복사 위치에 쓸 수 있는지 확인하세요."
           }
         }
       }
@@ -816,7 +816,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lightroom 카탈로그를 찾을 수 없음. Lightroom에서 직접 이동하십시오."
+            "value": "Lightroom 카탈로그를 찾을 수 없어요. Lightroom에서 직접 이동하세요."
           }
         }
       }
@@ -836,7 +836,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "카드를 포맷하지 못했습니다. 카드를 사용 중인 앱을 종료한 다음 다시 시도하십시오."
+            "value": "카드를 포맷하지 못했어요. 카드를 사용 중인 앱을 종료한 다음 다시 시도하세요."
           }
         }
       }
@@ -856,7 +856,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "카드 정보를 읽지 못했습니다. 카드를 꺼냈다가 다시 넣은 다음 다시 시도하십시오."
+            "value": "카드 정보를 읽지 못했어요. 카드를 꺼냈다가 다시 넣은 다음 시도하세요."
           }
         }
       }
@@ -916,7 +916,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "카메라 파일 %lld개를 삭제하시겠습니까?"
+            "value": "카메라 파일 %lld개를 삭제할까요?"
           }
         }
       }
@@ -936,7 +936,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "업로드한 파일을 카드에서 삭제하시겠습니까?"
+            "value": "업로드한 파일을 카드에서 삭제할까요?"
           }
         }
       }
@@ -976,7 +976,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mac 본체의 SD 카드 슬롯에 넣은 카드만 인식합니다."
+            "value": "Mac 본체의 SD 카드 슬롯에 넣은 카드만 인식해요."
           }
         }
       }
@@ -1036,7 +1036,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "복사한 파일을 다시 읽어 xxHash로 원본과 비교합니다."
+            "value": "복사한 파일을 다시 읽어 xxHash로 원본과 비교해요."
           }
         }
       }
@@ -1046,7 +1046,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "Google 포토에 업로드된 파일은 즉시 SD 카드에서 삭제됩니다. 삭제된 파일은 카드에서 Lightroom으로 가져올 수 없습니다."
+            "value": "Google 포토에 업로드한 파일은 바로 SD 카드에서 삭제돼요. 삭제한 파일은 카드에서 Lightroom으로 가져올 수 없어요."
           }
         }
       }
@@ -1076,7 +1076,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "모든 복사본을 확인한 다음 카드를 지웁니다"
+            "value": "모든 복사본을 확인한 다음 카드를 지워요"
           }
         }
       }
@@ -1106,7 +1106,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "카드마다 성공 여부와 관계없이 로그를 남깁니다. 보관 용량을 넘으면 오래된 로그부터 삭제됩니다."
+            "value": "카드마다 성공 여부와 관계없이 로그를 남겨요. 보관 용량을 넘으면 오래된 로그부터 삭제돼요."
           }
         }
       }
@@ -1116,7 +1116,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "모든 파일의 복사본과 Google 포토 업로드를 확인했습니다."
+            "value": "모든 파일의 복사본과 Google 포토 업로드를 확인했어요."
           }
         }
       }
@@ -1126,7 +1126,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "카드의 모든 파일이 지워집니다. 되돌릴 수 없습니다."
+            "value": "카드의 모든 파일이 지워져요. 되돌릴 수 없어요."
           }
         }
       }
@@ -1146,7 +1146,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "모든 파일이 이미 복사되어 있습니다."
+            "value": "모든 파일이 이미 복사돼 있어요."
           }
         }
       }
@@ -1156,7 +1156,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "모든 파일이 이미 업로드되어 있습니다."
+            "value": "모든 파일이 이미 업로드돼 있어요."
           }
         }
       }
@@ -1166,7 +1166,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "%@에 모두 복사했습니다."
+            "value": "%@에 모두 복사했어요."
           }
         }
       }
@@ -1186,7 +1186,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "촬영 날짜에 따라 2026/2026-10-14처럼 연도와 날짜 폴더에 저장됩니다. NAS 주소를 넣으면 NAS를 자동으로 연결합니다."
+            "value": "촬영 날짜에 따라 2026/2026-10-14처럼 연도와 날짜 폴더에 저장돼요. NAS 주소를 넣으면 NAS에 자동으로 연결해요."
           }
         }
       }
@@ -1196,7 +1196,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "카메라 파일이 아닌 파일도 함께 지워집니다. 되돌릴 수 없습니다."
+            "value": "카메라 파일이 아닌 파일도 함께 지워져요. 되돌릴 수 없어요."
           }
         }
       }
@@ -1206,7 +1206,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "업로드와 복사를 마친 다음 다시 시도하십시오."
+            "value": "업로드와 복사가 끝난 다음 다시 시도하세요."
           }
         }
       }
@@ -1276,7 +1276,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "카드를 포맷하시겠습니까?"
+            "value": "카드를 포맷할까요?"
           }
         }
       }
@@ -1336,7 +1336,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "이 카드의 파일 %lld개가 이미 Google 포토에 있습니다."
+            "value": "이 카드의 파일 %lld개가 이미 Google 포토에 있어요."
           }
         }
       }
@@ -1426,7 +1426,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "이 Wi-Fi 중 하나라도 근처에 있으면 집으로 인식합니다. macOS는 위치 접근 권한이 있는 앱에만 Wi-Fi 이름을 알려 줍니다."
+            "value": "이 Wi-Fi 중 하나라도 근처에 있으면 집으로 인식해요. macOS는 위치 접근 권한이 있는 앱에만 Wi-Fi 이름을 알려 줘요."
           }
         }
       }
@@ -1436,7 +1436,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lightroom Classic에서 그 폴더를 다시 가져와 주세요."
+            "value": "Lightroom Classic에서 그 폴더를 다시 가져오세요."
           }
         }
       }
@@ -1446,7 +1446,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lightroom Classic에서 그 폴더를 다시 가져와 주세요. 가져오기 설정을 \"추가\"로 두면 다음부터는 창 없이 들어가요."
+            "value": "Lightroom Classic에서 그 폴더를 다시 가져오세요. 가져오기 설정을 \"추가\"로 두면 다음부터는 창 없이 들어가요."
           }
         }
       }
@@ -1456,7 +1456,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lightroom Classic의 설정 > 일반에서 ‘메모리 카드가 감지되면 가져오기 대화 상자 표시’를 끄십시오."
+            "value": "Lightroom Classic의 설정 > 일반에서 ‘메모리 카드가 감지되면 가져오기 대화 상자 표시’를 끄세요."
           }
         }
       }
@@ -1476,7 +1476,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "SD 카드를 넣으면 시작합니다."
+            "value": "SD 카드를 넣으면 시작해요."
           }
         }
       }
@@ -1546,7 +1546,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lightroom으로 가져오기 전에는 사용하지 마십시오."
+            "value": "사진을 Lightroom으로 가져온 뒤에 켜세요."
           }
         }
       }
@@ -1556,7 +1556,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "느린 Wi-Fi에서 다른 앱이 쓸 대역폭을 남깁니다. 업로드 중에도 켜고 끌 수 있습니다. 프록시를 설정했으면 사용할 수 없습니다."
+            "value": "느린 Wi-Fi에서 다른 앱이 쓸 대역폭을 남겨요. 업로드 중에도 켜고 끌 수 있어요. 프록시를 설정하면 사용할 수 없어요."
           }
         }
       }
@@ -1586,7 +1586,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "NAS에 같은 날짜 폴더가 이미 Lightroom에 있음. Lightroom에서 직접 이동하십시오."
+            "value": "NAS에 같은 날짜 폴더가 이미 Lightroom에 있어요. Lightroom에서 직접 이동하세요."
           }
         }
       }
@@ -1596,7 +1596,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "카드를 넣으면 Lightroom 가져오기 창도 함께 열립니다."
+            "value": "카드를 넣으면 Lightroom 가져오기 창도 함께 열려요."
           }
         }
       }
@@ -1606,7 +1606,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lightroom이 종료되지 않았습니다. 실행 중인 작업을 묻는 창이 열려 있으면 ‘종료’를 선택한 후 다시 시도하십시오."
+            "value": "Lightroom이 종료되지 않았어요. 실행 중인 작업을 묻는 창이 열려 있으면 ‘종료’를 선택한 뒤 다시 시도하세요."
           }
         }
       }
@@ -1616,7 +1616,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lightroom이 실행 중이 아닙니다. 다음에 실행하면 추가됩니다."
+            "value": "Lightroom이 실행 중이 아니에요. 다음에 실행하면 추가돼요."
           }
         }
       }
@@ -1626,7 +1626,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lightroom이 다른 위치 기준으로 관리하는 폴더임. Lightroom에서 직접 이동하십시오."
+            "value": "Lightroom이 다른 위치 기준으로 관리하는 폴더예요. Lightroom에서 직접 이동하세요."
           }
         }
       }
@@ -1636,7 +1636,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "카탈로그를 변경하는 동안 Lightroom이 종료되었다가 다시 실행됩니다."
+            "value": "카탈로그를 변경하는 동안 Lightroom이 종료됐다가 다시 실행돼요."
           }
         }
       }
@@ -1666,7 +1666,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lightroom: 가져오기 창이 열렸습니다. 파일이 이동되지 않도록 ‘추가’를 선택한 후 가져오십시오."
+            "value": "Lightroom: 가져오기 창이 열렸어요. 파일이 이동되지 않게 ‘추가’를 선택한 뒤 가져오세요."
           }
         }
       }
@@ -1796,7 +1796,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "연결이 빠르면 높일수록 빨라집니다. Wi-Fi가 느리면 2–3이 적당합니다."
+            "value": "연결이 빠르면 높일수록 빨라져요. Wi-Fi가 느리면 2–3이 적당해요."
           }
         }
       }
@@ -1826,7 +1826,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "폴더 %1$lld개를 %2$@에서 %3$@(으)로 이동하시겠습니까?"
+            "value": "폴더 %1$lld개를 %2$@에서 %3$@(으)로 이동할까요?"
           }
         }
       }
@@ -1976,7 +1976,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "gotohp에 로그인된 Google 계정이 없습니다. gotohp에서 로그인한 후 다시 시도하십시오."
+            "value": "gotohp에 로그인한 Google 계정이 없어요. gotohp에서 로그인한 뒤 다시 시도하세요."
           }
         }
       }
@@ -2196,7 +2196,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "다른 파일도 함께 지워집니다."
+            "value": "다른 파일도 함께 지워져요."
           }
         }
       }
@@ -2216,7 +2216,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "다른 파일은 카드에 그대로 남습니다."
+            "value": "다른 파일은 카드에 그대로 남아요."
           }
         }
       }
@@ -2246,7 +2246,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "복사한 위치에서 이동하지 않고 추가합니다. 이름이 같은 RAW와 JPEG는 한 장으로 추가됩니다."
+            "value": "복사한 위치에서 이동하지 않고 추가해요. 이름이 같은 RAW와 JPEG는 한 장으로 추가해요."
           }
         }
       }
@@ -2336,7 +2336,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "인터넷이 느릴 때 추천합니다. RAW와 동영상은 집에 오면 복사본에서 업로드합니다."
+            "value": "인터넷이 느릴 때 추천해요. RAW와 동영상은 집에 오면 복사본에서 업로드해요."
           }
         }
       }
@@ -2346,7 +2346,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "인터넷이 느릴 때 추천합니다. RAW와 동영상은 다음에 카드를 넣을 때 업로드합니다."
+            "value": "인터넷이 느릴 때 추천해요. RAW와 동영상은 다음에 카드를 넣을 때 업로드해요."
           }
         }
       }
@@ -2416,7 +2416,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "SD 카드에는 휴지통이 없어 되돌릴 수 없습니다. 다른 파일은 그대로 남습니다."
+            "value": "SD 카드에는 휴지통이 없어 되돌릴 수 없어요. 다른 파일은 그대로 남아요."
           }
         }
       }
@@ -2476,7 +2476,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "gotohp에서 먼저 로그인하십시오."
+            "value": "gotohp에서 먼저 로그인하세요."
           }
         }
       }
@@ -2516,7 +2516,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "NAS에 없는 파일이 있어 원본을 그대로 두었습니다. 다시 옮기십시오."
+            "value": "NAS에 없는 파일이 있어 원본을 그대로 두었어요. 다시 이동하세요."
           }
         }
       }
@@ -2656,7 +2656,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "카드 이름은 %@로 지정됩니다."
+            "value": "카드 이름은 %@로 지정돼요."
           }
         }
       }
@@ -2686,7 +2686,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "복사한 파일이 대상 위치에 없습니다. 연결 상태를 확인한 후 다시 시도하십시오."
+            "value": "복사한 파일이 대상 위치에 없어요. 연결 상태를 확인한 뒤 다시 시도하세요."
           }
         }
       }
@@ -2696,7 +2696,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "재시작하면 언어가 변경됩니다."
+            "value": "재시작하면 언어가 바뀌어요."
           }
         }
       }
@@ -2706,7 +2706,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "NAS의 연도 폴더가 아직 Lightroom에 없음. Lightroom에서 직접 이동하십시오."
+            "value": "NAS의 연도 폴더가 아직 Lightroom에 없어요. Lightroom에서 직접 이동하세요."
           }
         }
       }
@@ -2716,7 +2716,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "하위 폴더가 있음. Lightroom에서 직접 이동하십시오."
+            "value": "하위 폴더가 있어요. Lightroom에서 직접 이동하세요."
           }
         }
       }
@@ -2826,7 +2826,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "업로드한 파일이 Google 저장용량에 포함됩니다."
+            "value": "업로드한 파일이 Google 저장용량에 포함돼요."
           }
         }
       }
@@ -2836,7 +2836,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "원본 화질로 업로드해도 Google 저장용량을 사용하지 않습니다."
+            "value": "원본 화질로 업로드해도 Google 저장용량을 사용하지 않아요."
           }
         }
       }
@@ -2846,7 +2846,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "집에 오면 복사본에서 전부 업로드합니다."
+            "value": "집에 오면 복사본에서 전부 업로드해요."
           }
         }
       }
@@ -2856,7 +2856,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "RAW와 동영상까지 전부 지금 업로드합니다."
+            "value": "RAW와 동영상까지 전부 지금 업로드해요."
           }
         }
       }
@@ -3156,7 +3156,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "gotohp가 %@ 계정으로 설정되어 있어 업로드하지 않았습니다. 설정에서 계정을 선택하십시오."
+            "value": "gotohp가 %@ 계정으로 설정돼 있어 업로드하지 않았어요. 설정에서 계정을 선택하세요."
           }
         }
       }
@@ -3166,7 +3166,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "gotohp에 로그인된 계정은 사용할 수 없습니다."
+            "value": "gotohp에 로그인한 계정은 사용할 수 없어요."
           }
         }
       }
@@ -3176,7 +3176,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "gotohp를 찾을 수 없습니다. 응용 프로그램 폴더에 gotohp.app을 설치한 후 다시 시도하십시오."
+            "value": "gotohp를 찾을 수 없어요. 응용 프로그램 폴더에 gotohp.app을 설치한 뒤 다시 시도하세요."
           }
         }
       }
@@ -3186,7 +3186,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "gotohp가 파일을 업로드하기 전에 종료되었습니다. 로그에서 원인을 확인하십시오."
+            "value": "gotohp가 파일을 업로드하기 전에 종료됐어요. 로그에서 원인을 확인하세요."
           }
         }
       }
